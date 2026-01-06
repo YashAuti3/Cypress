@@ -1,0 +1,22 @@
+{
+  "name": "cypress",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "pretest": "echo i am pretest",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "cy-test": "cypress run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cypress": "^15.8.1"
+  },
+  "devDependencies": {
+    "cypress-downloadfile": "^1.2.4",
+    "cypress-file-upload": "^5.0.8"
+  }
+}
